@@ -285,6 +285,11 @@ section {
     line-height: 1.5;
 }
 
+.badge-pending {
+    border-style: dashed;
+    opacity: 0.8;
+}
+
 .item-link {
     display: inline-flex;
     align-items: center;
